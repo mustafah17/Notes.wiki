@@ -1,0 +1,1 @@
+git init - initialises current directory into local git repository
