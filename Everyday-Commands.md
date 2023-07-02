@@ -11,4 +11,4 @@
 
 * **git commit** = staged files get committed locally
 * **git commit -a -m "commit no.1"** = skips having to 'add' all modified files before committing
-* **git push** = pushes to remote
+* **git push** = pushes changes to remote
