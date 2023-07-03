@@ -1,4 +1,5 @@
 ### Initialise Directory
+* **git clone** = download from remote repository
 * **git init** = initialises current directory into local git repository 
 * **git remote add origin <http/ssh>** = links local repository to remote one
 * **git push -u origin master** = pushes to origin 'master' branch and sets as default
@@ -33,6 +34,9 @@ Visualisation: http://git-school.github.io/visualizing-git/
 * **git branch "name"** = create new branch 
 * **git checkout "name"** = moves HEAD pointer to specified branch
 * **git checkout -b "name"** = does those 2 command^ in one line
+* **git merge "branch"** = merge current branch w/ specified one
+* **git reset** = resets to a previous commit
+
 
 
 
