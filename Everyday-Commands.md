@@ -12,3 +12,15 @@
 * **git commit** = staged files get committed locally
 * **git commit -a -m "commit no.1"** = skips having to 'add' all modified files before committing
 * **git push** = pushes changes to remote
+<br/>
+
+* **git log** = returns a log of commits
+* **git log --oneline** = shortened version
+* **git log -5** = parameter limits number of commits displayed
+* **git log --stat** = 'git status' kind of output for each commit
+* **git log --patch** = 'git diff' kind of output for each commit
+
+
+
+
+
