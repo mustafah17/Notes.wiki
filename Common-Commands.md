@@ -32,6 +32,7 @@
 ### Branching
 Visualisation: http://git-school.github.io/visualizing-git/
 * **git branch "name"** = create new branch 
+* **git branch -d "name"** = delete stated branch
 * **git checkout "name"** = moves HEAD pointer to specified branch
 * **git checkout -b "name"** = does those 2 command^ in one line
 * **git merge "branch"** = merge current branch w/ specified one
