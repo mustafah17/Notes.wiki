@@ -37,6 +37,7 @@ Visualisation: http://git-school.github.io/visualizing-git/
 * **git branch -d "name"** = delete stated branch
 * **git merge "branch"** = merge current branch w/ specified one
 * **git reset** = resets to a previous commit
+* **git fetch** = refreshes local knowledge of origin
 
 
 
