@@ -36,6 +36,7 @@ Visualisation: http://git-school.github.io/visualizing-git/
 * **git checkout -b "name"** = does those 2 command^ in one line
 * **git branch -d "name"** = delete stated branch
 * **git merge "branch"** = merge current branch w/ specified one
+<br/>
 
 ### Other Useful Commands
 * **git pull** = pulls down changes from origin onto local
